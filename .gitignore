@@ -1,0 +1,13 @@
+# Ignore raw heavy data if needed (keep cleaned CSVs)
+data/raw/*.csv
+
+# Ignore temporary/system files
+.ipynb_checkpoints/
+__pycache__/
+*.tmp
+*.log
+~$*.xlsx
+
+# Optional: ignore PBIX if you only want screenshots (keep PBIX if < 25MB)
+# powerbi/*.pbix
+Excel/*.xlsx
