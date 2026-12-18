@@ -3,9 +3,9 @@
 End-to-end analysis of **23,197 Indian tech job postings** (Naukri 2026 dataset), covering data cleaning in Excel, business querying in MySQL, statistical validation in Python, and a 3-page Power BI dashboard.
 
 ## Dashboard Preview
-![Market Overview](powerbi/screenshots/page1_market_overview.png)
-![Salary Insights](powerbi/screenshots/page2_salary_insights.png)
-![Data Quality & Hygiene](powerbi/screenshots/page3_quality_unpaid.png)
+![Market Overview](PowerBi/screenshots/page1_market_overview.png)
+![Salary Insights](PowerBi/screenshots/page2_salary_insights.png)
+![Data Quality & Hygiene](PowerBi/screenshots/page3_quality_unpaid.png)
 
 ## Tech Stack
 - **Excel:** Formatting, data audit, table conversion, cleaning log
@@ -53,23 +53,24 @@ End-to-end analysis of **23,197 Indian tech job postings** (Naukri 2026 dataset)
 ## Project Structure
 
 india-tech-job-market-2026-analysis/
-├── data/
-│   └── raw/
-├── excel/
-│   ├── indian_tech_jobs_2026_cleaned.xlsx
-│   └── cleaning_log.xlsx
-├── sql/
-│   ├── analysis_queries.sql
-│   ├── jobs_full_cleaned.csv
-│   └── salary_filtered.csv
+├── Data/
+│ └── indian_tech_jobs_2026_raw.csv
+├── Excel/
+│ └── cleaning_log.xlsx
+├── SQL/
+│ ├── analysis_queries.sql
+│ ├── jobs_full_cleaned.csv
+│ └── salary_filtered.csv
 ├── notebooks/
-│   └── eda_statistical_analysis.ipynb
-├── powerbi/
-│   ├── india_job_market_dashboard.pbix
-│   └── screenshots/
-│       ├── page1_market_overview.png
-│       ├── page2_salary_insights.png
-│       └── page3_quality_unpaid.png
+│ └── eda_statistical_analysis.ipynb
+├── PowerBi/
+│ ├── india_job_market_dashboard.pbix
+│ ├── jobs_full_cleaned.csv
+│ ├── salary_filtered.csv
+│ └── screenshots/
+│ ├── page1_market_overview.png
+│ ├── page2_salary_insights.png
+│ └── page3_quality_unpaid.png
 └── README.md
 
 
